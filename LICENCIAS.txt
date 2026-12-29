@@ -1,0 +1,35 @@
+CONVERSOR DE FORMATOS 2.7.6 - COMPONENTES DE TERCEROS
+=====================================================
+
+El código propio de esta app (conversor.py, Conversor.pyw, los scripts de
+instalación, el icono y la campanita, que se genera dentro de la app) se
+publica bajo la licencia MIT (ver el archivo LICENSE).
+
+La app usa estos componentes de terceros. NINGUNO va incluido dentro del zip:
+el instalador los descarga desde sus fuentes oficiales en tu PC.
+
+1. PySide6 (Qt for Python) - versiones 6.7 a 6.12
+   Uso: la ventana, la vista previa y el reproductor.
+   Licencia: LGPL v3 (también disponible bajo GPL v2/v3 y licencia comercial).
+   Se instala aparte con pip dentro de la carpeta "venv" de la app, por lo
+   que puedes sustituirla por otra versión compatible cuando quieras.
+   Web: https://doc.qt.io/qtforpython/
+
+2. Python 3.10 a 3.15
+   Uso: el lenguaje en el que está hecha la app. Si tu PC no tiene una
+   versión compatible, el instalador instala Python 3.12 con winget.
+   Licencia: Python Software Foundation License (PSF).
+   Web: https://www.python.org/
+
+3. FFmpeg (compilación de Gyan Doshi, paquete de winget "Gyan.FFmpeg")
+   Uso: hace las conversiones y lee la información de los archivos.
+   Licencia: GPL v3 (la compilación completa de Gyan incluye componentes GPL).
+   No va incluido en el zip: lo instala cada usuario con winget, y la app
+   solo lo ejecuta como programa aparte.
+   Web: https://www.gyan.dev/ffmpeg/builds/ y https://ffmpeg.org/
+
+4. Fuentes de Windows (Segoe UI y Segoe Fluent Icons)
+   Uso: textos e iconos de la interfaz.
+   No se incluyen: la app usa las que ya trae Windows.
+
+Licencias consultadas el 28 de diciembre de 2026.

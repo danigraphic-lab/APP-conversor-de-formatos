@@ -1,0 +1,57 @@
+CONVERSOR DE FORMATOS 2.7.6 - CÓMO INSTALARLO
+=============================================
+
+REQUISITOS
+- Windows 11 de 64 bits. En Windows 10 todavía no se ha probado.
+- Conexión a internet durante la instalación (la app después funciona sin ella).
+- NO hace falta instalar Python a mano: el instalador lo hace por ti si hace falta.
+
+INSTALAR
+1. Extrae el zip en una carpeta fija, por ejemplo "Documentos\Apps".
+   No la dejes en Descargas: si luego mueves la carpeta, tendrás que volver
+   a ejecutar el instalador.
+2. Entra en la carpeta "Conversor" y haz doble clic en "instalar.bat".
+3. Se abrirá una ventana negra que va mostrando los pasos [1/7] a [7/7].
+   La primera vez tarda unos minutos, porque descarga lo necesario:
+   - Python, si tu PC no tiene una versión compatible (de la 3.10 a la 3.15).
+     Si ya tienes otros Python, no se tocan.
+   - Las librerías de la app (unos 120 MB).
+   - FFmpeg, si no lo tienes.
+4. Al terminar, la app se abre sola. A partir de entonces, ábrela desde el
+   acceso directo del escritorio o desde el menú Inicio.
+
+AVISO DE WINDOWS AL ABRIR "instalar.bat"
+La app no está firmada (firmarla cuesta dinero cada año), así que Windows
+puede avisarte al abrir el instalador. No siempre sale, y puede salir de dos
+formas:
+- «Windows protegió su PC»: pulsa «Más información» y luego «Ejecutar de
+  todas formas».
+- «Abrir archivo: advertencia de seguridad»: pulsa «Ejecutar».
+Descarga la app solo desde el enlace oficial de danigraphic.
+
+IMPORTANTE
+- No borres ni muevas la carpeta "Conversor": la app funciona desde ahí.
+- No abras "conversor.py" con doble clic: usa siempre el acceso directo.
+
+ACTUALIZAR A UNA VERSIÓN NUEVA
+1. Extrae el zip nuevo encima de la carpeta actual, sustituyendo los archivos.
+2. Vuelve a ejecutar "instalar.bat". Cierra la app sola si está abierta y no
+   pierdes tus ajustes.
+
+FALLOS HABITUALES
+- «No se pudo instalar Python» o «winget no se reconoce»: instala o actualiza
+  «Instalador de aplicación» desde Microsoft Store y vuelve a probar. También
+  puedes instalar Python 3.12 desde python.org.
+- «FFmpeg sigue sin aparecer»: cierra sesión o reinicia el PC y vuelve a
+  ejecutar "instalar.bat".
+- Un archivo sale como «Error»: clic derecho sobre él › «Ver detalle».
+- La app no abre: vuelve a ejecutar "instalar.bat". Si sigue sin abrir, el
+  motivo está en %LOCALAPPDATA%\Conversor\errores.log
+
+DESINSTALAR
+1. Borra la carpeta "Conversor".
+2. Borra el acceso directo «Conversor de formatos» del escritorio y del menú
+   Inicio (y desáncla la app de la barra de tareas si la anclaste).
+3. Opcional: borra la carpeta %LOCALAPPDATA%\Conversor (tema y registro).
+4. Python y FFmpeg se quedan instalados porque otras apps pueden usarlos. Si
+   no los necesitas, desinstálalos desde Configuración > Aplicaciones.
